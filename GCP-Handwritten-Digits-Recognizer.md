@@ -57,7 +57,7 @@ docker build -t digits-fastapi-app .
 ```
 To deploy on Google Cloud Run, it only supports on Linux/amd64:
 ```
-docker buildx build --platform linux/amd64 -t digits-fastapi-app .
+docker buildx build --platform linux/amd64 -t digits-fastapi-app-amd64 .
 ```
 
 2. Run the container:
@@ -77,12 +77,15 @@ curl -X 'POST' 'http://127.0.0.1:8080/predict' \
 ## Step 7: Deploy on GCP
 1. Push the Docker image to Google Cloud Artifact Registry:
 ```
-gcloud auth configure-docker <location>-docker.pkg.dev
-docker tag digits-fastapi-app gcr.io/your-project-id/digits-fastapi-app:latest
-docker push gcr.io/your-project-id/digits-fastapi-app:latest
+gcloud auth configure-docker us-central1-docker.pkg.dev
+docker tag digits-fastapi-app-amd64 us-central1-docker.pkg.dev/**<your-project-id>**/digits-fastapi-app-amd64/digits-fastapi-app-amd64:latest
+docker push us-central1-docker.pkg.dev/**<your-project-id>**/digits-fastapi-app-amd64/digits-fastapi-app-amd64
 ```
 2. Deploy the Docker image on Google Cloud Run or another service within GCP.
-
+```
+gcloud run services replace ./gcp/service.yaml --region us-central1
+gcloud run services set-iam-policy digits-fastapi-app-amd64 ./gcp/gcr-service-policy.yaml --region us-central1
+```
 
 # Usage
 ## API Endpoint: `/predict`
