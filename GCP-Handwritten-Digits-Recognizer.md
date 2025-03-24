@@ -55,6 +55,11 @@ cd ./ml && python3 train.py --data ./data --checkpoint_dir ./work_dirs/exp1 --ma
 ```
 docker build -t digits-fastapi-app .
 ```
+To deploy on Google Cloud Run, it only supports on Linux/amd64:
+```
+docker buildx build --platform linux/amd64 -t digits-fastapi-app .
+```
+
 2. Run the container:
 ```
 docker run -d -p 8080:8080 --name digits-api-container digits-fastapi-app
