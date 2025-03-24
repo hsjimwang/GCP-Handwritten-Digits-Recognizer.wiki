@@ -79,8 +79,8 @@ curl -X 'POST' 'http://127.0.0.1:8080/predict' \
 1. Push the Docker image to Google Cloud Artifact Registry:
 ```
 gcloud auth configure-docker us-central1-docker.pkg.dev
-docker tag digits-fastapi-app-amd64 us-central1-docker.pkg.dev/**<your-project-id>**/digits-fastapi-app-amd64/digits-fastapi-app-amd64:latest
-docker push us-central1-docker.pkg.dev/**<your-project-id>**/digits-fastapi-app-amd64/digits-fastapi-app-amd64
+docker tag digits-fastapi-app-amd64 us-central1-docker.pkg.dev/<your-project-id>/digits-fastapi-app-amd64/digits-fastapi-app-amd64:latest
+docker push us-central1-docker.pkg.dev/<your-project-id>/digits-fastapi-app-amd64/digits-fastapi-app-amd64
 ```
 2. Deploy the Docker image on Google Cloud Run or another service within GCP.
 ```
