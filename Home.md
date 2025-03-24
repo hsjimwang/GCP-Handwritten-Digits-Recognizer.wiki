@@ -7,11 +7,11 @@ The GCP Handwritten Digits Recognizer is a deep learning-based project designed 
 This project demonstrates how to deploy a machine learning model on GCP to recognize handwritten digits from images provided by users. It includes building the model, deploying it using FastAPI, and testing the API.
 
 # Features
-* Digit Recognition: Recognizes digits (0-9) from images of handwritten digits.
-* Cloud Deployment: Deployed on Google Cloud Platform, making it accessible and scalable.
-* API Endpoint: Provides an easy-to-use API for digit recognition via HTTP POST requests.
-* FastAPI Integration: FastAPI serves as the framework for the API, enabling fast and efficient requests.
-* Image Preprocessing: Input images are preprocessed to match the required format for the neural network.
+* **Digit Recognition**: Recognizes digits (0-9) from images of handwritten digits.
+* **Cloud Deployment**: Deployed on Google Cloud Platform, making it accessible and scalable.
+* **API Endpoint**: Provides an easy-to-use API for digit recognition via HTTP POST requests.
+* **FastAPI Integration**: FastAPI serves as the framework for the API, enabling fast and efficient requests.
+* **Image Preprocessing**: Input images are preprocessed to match the required format for the neural network.
 
 # Requirements
 * Python 3.7 or higher
