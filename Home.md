@@ -47,7 +47,7 @@ You can train the model locally or use pre-trained weights if available.
 ```
 cd ./ml && python3 train.py --data ./data --checkpoint_dir ./work_dirs/exp1 --max_epochs 50 --batch_size 256 --num_workers 16
 ```
-Once you finish training, before deployment, please put your best model at[emnist_digits_recognizer.ckpt](https://github.com/hsjimwang/GCP-Handwritten-Digits-Recognizer/blob/main/ml/emnist_digits_recognizer.ckpt) (Or modify the model path in https://github.com/hsjimwang/GCP-Handwritten-Digits-Recognizer/blob/main/app/main.py)
+Once you finish training, before deployment, please put your best model at [ml/emnist_digits_recognizer.ckpt](https://github.com/hsjimwang/GCP-Handwritten-Digits-Recognizer/blob/main/ml/emnist_digits_recognizer.ckpt) (Or modify the model path in https://github.com/hsjimwang/GCP-Handwritten-Digits-Recognizer/blob/main/app/main.py)
 
 ## Step 5: Dockerize the Application
 1. Build the Docker image for the application:
