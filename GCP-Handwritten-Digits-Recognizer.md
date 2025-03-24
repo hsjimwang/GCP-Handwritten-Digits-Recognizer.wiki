@@ -80,7 +80,7 @@ docker push gcr.io/your-project-id/digits-fastapi-app:latest
 
 
 # Usage
-##API Endpoint: `/predict`
+## API Endpoint: `/predict`
 * **Method**: `POST`
 * **Request**: The request body should contain a multipart form-data with a file field (file) pointing to an image of a handwritten digit.
 * **Response**: The response will return a JSON object containing the predicted digit and the confidence score.
