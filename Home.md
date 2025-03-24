@@ -79,11 +79,13 @@ gcloud auth configure-docker us-central1-docker.pkg.dev
 docker tag digits-fastapi-app-amd64 us-central1-docker.pkg.dev/<your-project-id>/digits-fastapi-app-amd64/digits-fastapi-app-amd64:latest
 docker push us-central1-docker.pkg.dev/<your-project-id>/digits-fastapi-app-amd64/digits-fastapi-app-amd64
 ```
+* Note: You can customize the GCP location, project id, and docker image name.
 2. Deploy the Docker image on Google Cloud Run or another service within GCP.
 ```
 gcloud run services replace ./gcp/service.yaml --region us-central1
 gcloud run services set-iam-policy digits-fastapi-app-amd64 ./gcp/gcr-service-policy.yaml --region us-central1
 ```
+* Note: The location name must be identical to the above item.
 
 # Usage
 ## API Endpoint: `/predict`
