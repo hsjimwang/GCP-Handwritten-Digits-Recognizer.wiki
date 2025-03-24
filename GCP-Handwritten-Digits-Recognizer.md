@@ -12,7 +12,7 @@ This project demonstrates how to deploy a machine learning model on GCP to recog
 * FastAPI Integration: FastAPI serves as the framework for the API, enabling fast and efficient requests.
 * Image Preprocessing: Input images are preprocessed to match the required format for the neural network.
 
-Requirements
+# Requirements
 * Python 3.7 or higher
 * Docker
 * Google Cloud Platform (GCP) Account
