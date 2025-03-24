@@ -8,10 +8,10 @@ This project demonstrates how to deploy a machine learning model on GCP to recog
 
 # Features
 * **Digit Recognition**: Recognizes digits (0-9) from images of handwritten digits.
-* **Cloud Deployment**: Deployed on Google Cloud Platform, making it accessible and scalable.
-* **API Endpoint**: Provides an easy-to-use API for digit recognition via HTTP POST requests.
-* **FastAPI Integration**: FastAPI serves as the framework for the API, enabling fast and efficient requests.
 * **Image Preprocessing**: Input images are preprocessed to match the required format for the neural network.
+* **Cloud Deployment**: Deployed on Google Cloud Platform, making it accessible and scalable.
+* **FastAPI Integration**: FastAPI serves as the framework for the API, enabling fast and efficient requests.
+* **API Endpoint**: Provides an easy-to-use API for digit recognition via HTTP POST requests.
 
 # Requirements
 * Python 3.7 or higher
