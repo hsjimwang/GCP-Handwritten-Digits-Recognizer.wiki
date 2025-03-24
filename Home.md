@@ -15,14 +15,11 @@ This project demonstrates how to deploy a machine learning model on GCP to recog
 
 # Requirements
 * Python 3.7 or higher
+* Python Dependencies
 * Docker
 * Google Cloud Platform (GCP) Account
-* FastAPI
-* PyTorch
-* cv2 (OpenCV) & Pillow
 * Google Cloud Storage (optional for storage)
 * GCP Artifact Registry (for container images)
-
 # Setup and Installation
 ## Step 1: Clone the Repository
 Clone this repository to your local machine:
